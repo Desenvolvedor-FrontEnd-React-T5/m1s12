@@ -1,5 +1,5 @@
 export function verificar(resposta, correta) {
-  return resposta === correta;
+  return Number(resposta) === correta;
 }
 
 export function mensagemFinal(acertos, total) {

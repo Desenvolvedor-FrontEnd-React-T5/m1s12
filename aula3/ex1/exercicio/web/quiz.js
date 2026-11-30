@@ -17,6 +17,7 @@ let acertos = 0;
 let respondeu = false;
 
 function verificar(resposta, correta) {
+  debugger;
   return resposta === correta;
 }
 

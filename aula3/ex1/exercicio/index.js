@@ -8,7 +8,7 @@ const prompt = promptSync();
 console.log(chalk.bold.yellow("=== QUIZ DA COPA 2026 ==="));
 let acertos = 0;
 
-for (let i = 0; i <= perguntas.length; i++) {
+for (let i = 0; i < perguntas.length; i++) {
   const q = perguntas[i];
   console.log(chalk.cyan(`\n${i + 1}) ${q.pergunta}`));
   q.opcoes.forEach(function (opcao, indice) {
