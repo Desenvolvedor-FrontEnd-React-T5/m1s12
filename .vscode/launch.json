@@ -1,0 +1,14 @@
+{
+    "configurations": [
+    {
+        "name": "Launch Program",
+        "program": "${workspaceFolder}/aula3/ex1/exercicio/index.js",
+        "request": "launch",
+        "console":"integratedTerminal",
+        "skipFiles": [
+            "<node_internals>/**"
+        ],
+        "type": "node"
+    }
+    ]
+}
